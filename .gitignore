@@ -11,3 +11,6 @@ chat_history/
 
 chromadb/
 
+.idea/
+
+.vscode/
