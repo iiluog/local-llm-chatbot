@@ -8,4 +8,6 @@ chat_histories/
 
 chat_history/
 
-vector_databases/
+
+chromadb/
+

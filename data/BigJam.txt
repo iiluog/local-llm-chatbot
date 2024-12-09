@@ -1,0 +1,137 @@
+Cos'è la Big Jam?
+La Big Jam è un evento creativo unico nel suo genere, progettato per stimolare la collaborazione, l'innovazione e la sperimentazione. 
+
+Come si svolge?
+In un intenso fine settimana, i partecipanti lavorano in team multidisciplinari per trasformare idee in progetti concreti. Che si tratti di videogiochi, animazioni, esperienze interattive o opere audiovisive, ogni creazione nasce dall'unione di competenze diverse e dalla passione per l'arte e la tecnologia. È un'occasione per imparare, mettersi alla prova e creare qualcosa di straordinario insieme.
+
+Dove si svolge?
+A BigRock, la scuola di riferimento in Italia per le arti digitali. Situata a Roncade, vicino a Treviso, BigRock è un centro di formazione avanzato per aspiranti artisti 3D, game developer, sound designer e concept artist. Con un ambiente dinamico, laboratori tecnologicamente all'avanguardia e uno spirito di continua innovazione, BigRock è il luogo ideale per stimolare la creatività e la collaborazione.
+
+Quando si svolge?
+- è iniziata Venerdì 29 Novembre 2024, ore 20:00  
+  L'evento parte con l'annuncio del tema della jam e la formazione dei gruppi.  
+- termina Domenica 1 Dicembre 2024, ore 19:30  
+  Si conclude con la presentazione ufficiale dei progetti e una celebrazione finale.
+
+Quali master sono coinvolti? 
+ - Coding, Soung e Game, che realizzeranno un videogioco.
+ - Computer Grafica, che realizzerà render statici.
+ - Concept Art, che realizzerà dei concept per un videogioco.
+
+Quali sono i temi della Big Jam?
+ - per Coding, Sound, Game: "Tu controlli l'ambiente, non controlli il personaggio"
+ - per Computer Grafica: "Replicare l’immagine principale presente nel packaging di un set LEGO"
+ - per Concept Art: "Concept di ambienti, character e prop per un videogioco a tema uova genere Roguelike/Roguelite"
+
+Quanti gruppi ci sono?
+- 2 gruppi con gli studenti dei master Coding, Sound, e Game
+- 7 gruppi con gli studenti dei master Computer Grafica
+- 2 gruppi con gli studenti dei master Concept Art
+
+### PRIMO GRUPPO di Coding, Sound, Game
+  - Lorenzo Vichi (Coding)
+  - Mattia Piatti (Coding)
+  - Angelo Sulkaj (Sound)
+  - Luca Truant (Game)
+  - Leonardo Ferraro (Game)
+  - Simone Galatola (Game)
+  - Giovanni Mosele (Game)
+
+### SECONDO GRUPPO di Coding, Sound, Game  
+  - Ana Hysenaj (Coding)
+  - Francesco Vianello Mirabello (Sound)
+  - Michael Fanzutti (Game)
+  - Matteo Beda (Game)
+  - Simone De Toffoli (Game)
+  - Federico Gambula (Game)
+  - Alfonso Iacono (Game)
+
+### PRIMO GRUPPO di Computer Grafica
+  - Giada Consoli
+  - Giulia Maio
+  - Marco Marcuzzo Gratuito
+  - Federico Micossi
+  - Filippo Putzu
+  - Ilario Costella
+
+### SECONDO GRUPPO di Computer Grafica
+  - Leonardo Levi Morenos
+  - Valeria Testa
+  - Sabrina Lanfranchi
+  - Luca Liguori
+  - Annalisa Soria
+  - Giulia Arresta
+
+### TERZO GRUPPO di Computer Grafica
+  - Renato Monteasi
+  - Andra Maria Ursu
+  - Davide Casinelli
+  - Faiza Benhaoua
+  - Pierpaolo Bonora
+  - Sophie Mercuri
+
+### QUARTO GRUPPO di Computer Grafica
+  - Lorenzo Forzano
+  - Domenico Barreca
+  - Kevin Lagatta
+  - Matteo Hu
+  - Alessandro Onori
+  - Edoardo Di Giacomo
+
+### QUINTO GRUPPO di Computer Grafica
+  - Maddalena Argenziano
+  - Anna Blasi
+  - Leonardo Fanzutti
+  - Mattia Tumbarello
+  - Davide Ghebrous
+  - Peter Padovani
+
+### SESTO GRUPPO di Computer Grafica
+  - Andrea Lugato
+  - Edoardo Feliciello
+  - Leonardo Esposito
+  - Vanessa Carbone
+  - Lucrezia Contini
+  - Anna Cascino
+
+### SETTIMO GRUPPO di Computer Grafica
+  - Gabriele Attanasio
+  - Emiliano Sulkaj
+  - Emanuele Cerni
+  - Lorenzo Gasparro
+  - Mattia Mucedola
+  - Alice Jez
+
+### PRIMO GRUPPO di Concept Art
+  - Andrea Buonocore
+  - Matteo Vazquez
+  - Patrick Genova
+  - Elena Dragoni
+  - Leonardo Grespan
+
+### SECONDO GRUPPO di Concept Art
+  - Luce Giordani
+  - Marco Zoccoletto
+  - Matteo Gallina
+  - Emma Barsanti
+  - Alessandro Maddau
+  - Bianca Sarcona
+
+
+Quali sono le scadenze?
+- **Domenica 1 Dicembre 2024, ore 19:30:** Consegna dei lavori su Simba.
+
+Quali sono le regole?
+1. Tutti i lavori devono essere consegnati entro domenica alle 19:30.
+2. È vietato usare pc personali e progetti già pronti.
+3. Ogni gruppo ha libera organizzazione.
+4. È consentito uscire da scuola.
+
+Quali strumenti sono consentiti?
+  - Unity
+  - Unreal Engine
+  - Photoshop
+  - Audacity
+
+
+Confessionale: Per chi vuole, può confessare i suoi momenti più alti e più bassi della Big Jam nella Game Room. Le istruzioni sono scritte su un postit.
