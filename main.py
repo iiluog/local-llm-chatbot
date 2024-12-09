@@ -53,7 +53,7 @@ class Chatbot:
                     # Concatenare i contenuti dei documenti
                     context = "\n\n".join(["Risultati della ricerca:", *[doc.page_content for doc in relevant_docs]])
                     summary = self.summarize_context(pre_prompt, context, user_input)
-                    self.current_history.append("system", summary)
+                    self.current_history.append("assistant", summary)
             else:
                 print("Input vuoto: saltando la ricerca nel database")
                 
@@ -114,7 +114,7 @@ class Chatbot:
         for _, llm_response in self.llm_manager.generate_response(base_messages, stream=False):
             final_response = llm_response
             
-        return final_response
+        return f"Risultato della ricerca:\n\n{final_response}"
         
     # Nuovi metodi per gestire le chat history
     def create_new_chat(self, name: str):
